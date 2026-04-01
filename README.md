@@ -75,7 +75,6 @@ Published in top-tier conferences including CVPR, ICML, and ICLR.
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/hyang-aiml/  
-- GitHub (Main): https://github.com/your-username  
 
 ---
 
